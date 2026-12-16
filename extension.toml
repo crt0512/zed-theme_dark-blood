@@ -1,0 +1,6 @@
+id = "dark-blood"
+name = "Dark Blood"
+version = "0.1.0"
+schema_version = 1
+authors = ["crt"]
+description = "A deep red dark theme, ported from VS Code's built-in Red theme."
